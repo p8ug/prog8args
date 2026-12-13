@@ -1,0 +1,9 @@
+[package]
+name = "args"
+description = "Simple command line arguments from BASIC"
+license = "MIT"
+prog8 = "14"
+
+[targets]
+c64      = ["src"]
+cx16     = ["src"]
