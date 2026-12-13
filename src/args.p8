@@ -17,6 +17,9 @@ args {
     sub parse() -> bool {
         ubyte i
 
+        ; always start from 0
+        argc = 0
+
         ; find first ':' if we have it
         while argptr[i] != $00 {
             if argptr[i] == ':' break
