@@ -6,4 +6,5 @@ prog8 = "14"
 
 [targets]
 c64      = ["src"]
+c128     = ["src"]
 cx16     = ["src"]
