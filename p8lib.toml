@@ -8,3 +8,4 @@ prog8 = "14"
 c64      = ["src"]
 c128     = ["src"]
 cx16     = ["src"]
+mega65   = ["src"]
