@@ -5,7 +5,8 @@ license = "MIT"
 prog8 = "14"
 
 [targets]
-c64      = ["src"]
-c128     = ["src"]
-cx16     = ["src"]
-mega65   = ["src"]
+c64      = ["src/c64"]
+c128     = ["src/c64"]
+cx16     = ["src/c64"]
+mega65   = ["src/c64"]
+rp6502   = ["src/rp6502"]

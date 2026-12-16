@@ -40,9 +40,9 @@ EMU128=$(EMU_CMD128) $(EMU_BASE) $(EMU_KERNAL) $(EMU_DISK) $(EMU_REU)
 EMUX16=x16emu -scale 2 -rtc -fsroot build/
 
 PCC=prog8c
-PCCARGSC64=-srcdirs src -asmlist -target c64 -out build
-PCCARGSC128=-srcdirs src -asmlist -target c128 -out build
-PCCARGSX16=-srcdirs src -asmlist -target cx16 -out build
+PCCARGSC64=-srcdirs src:src/c64 -asmlist -target c64 -out build
+PCCARGSC128=-srcdirs src:src/c64 -asmlist -target c128 -out build
+PCCARGSX16=-srcdirs src:src/c64 -asmlist -target cx16 -out build
 
 PROGS	= build/demo64.prg build/demo128.prg build/demox16.prg
 SRCS	= demo/demo.p8 src/args.p8
