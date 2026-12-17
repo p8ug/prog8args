@@ -14,6 +14,8 @@ args {
 
         ; get count from monitor
         argc = rp6502_process.args() - 1
+        if argc > MAXARGS
+            argc = MAXARGS
 
         ; copy pointers to our argv array
         i = 1
