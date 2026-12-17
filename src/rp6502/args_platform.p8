@@ -3,7 +3,7 @@
 args {
     %option ignore_unused
 
-    const ubyte MAXARGS = $08
+    const ubyte MAXARGS = $20
 
     uword[] @nosplit argv = [$0000] * MAXARGS
     ubyte argc = 0
@@ -13,11 +13,12 @@ args {
         ubyte i
 
         ; get count from monitor
-        argc = rp6502_process.args()
+        argc = rp6502_process.args() - 1
 
         ; copy pointers to our argv array
+        i = 1
         repeat argc {
-            argv[i] = rp6502_process.arg(i)
+            argv[i-1] = rp6502_process.arg(i)
             i++
         }
         return argc > 0
